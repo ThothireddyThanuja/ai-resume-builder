@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Uploaded files
+uploads/
+app/uploads/
+
+# Generated output
+app/outputs/
+outputs/
+
+# Temporary files
+temp/
+tmp/
+
+# Personal/generated files
+*.pdf
+*.zip
+*.json
+
+# OS
+.DS_Store
+Thumbs.db

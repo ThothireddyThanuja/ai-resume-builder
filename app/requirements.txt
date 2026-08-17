@@ -1,0 +1,8 @@
+langchain
+langsmith
+langchain-google-genai
+langchain_community
+langchain-core
+pypdf
+reportlab
+streamlit
